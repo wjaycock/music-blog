@@ -1,0 +1,67 @@
+.music-card {
+  width: 100%;
+  background-color: transparent;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: "Manrope", sans-serif;
+}
+
+.music-card:hover {
+  transform: translateY(-8px);
+}
+
+.album-art {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.3s ease;
+}
+
+.music-card:hover .album-art {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+.album-info {
+  padding: 16px 0 0 0;
+}
+
+.album-name {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #1a1a1a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+}
+
+.album-name strong {
+  font-weight: 600;
+}
+
+.artist-name {
+  font-size: 13px;
+  font-weight: 400;
+  color: #666;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+}
+
+.music-card.loading,
+.music-card.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  color: #999;
+  background-color: #fafafa;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;
+}
+
+.App {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.main-content {
+  position: relative;
+  width: 100%;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 24px 48px;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 40px;
+  justify-content: flex-end;
+}
+
+.navbar-links button {
+  background: none;
+  border: none;
+  color: #1a1a1a;
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+  pointer-events: auto;
+}
+
+.navbar-links button:hover {
+  opacity: 0.6;
+}
+
+.review-page.loading,
+.review-page.error,
+.all-reviews-page.loading {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Manrope", sans-serif;
+  color: #666;
+}

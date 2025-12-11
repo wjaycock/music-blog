@@ -1,0 +1,108 @@
+.all-reviews-page {
+  min-height: calc(100vh - 80px);
+  padding: 120px 48px 80px 48px;
+  font-family: "Manrope", sans-serif;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.page-header {
+  margin-bottom: 64px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  font-weight: 300;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.review-count {
+  font-size: 13px;
+  color: #999;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.reviews-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 48px 32px;
+  width: 100%;
+}
+
+.reviews-gallery .music-card {
+  width: 100%;
+  max-width: none;
+}
+
+.reviews-gallery .music-card .album-art {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease;
+}
+
+.reviews-gallery .music-card:hover .album-art {
+  transform: scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.reviews-gallery .music-card:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 1200px) {
+  .reviews-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 40px 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .all-reviews-page {
+    padding: 100px 32px 60px 32px;
+  }
+
+  .page-header {
+    margin-bottom: 48px;
+  }
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .reviews-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 32px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .reviews-gallery {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .reviews-gallery .music-card {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
+.all-reviews-page.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+}
+
+.all-reviews-page.loading p {
+  font-size: 13px;
+  color: #999;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
