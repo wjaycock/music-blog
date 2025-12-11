@@ -7,7 +7,7 @@ import "./css/App.css";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/music-blog">
       <div className="App">
         <NavBar />
         <main className="main-content">
